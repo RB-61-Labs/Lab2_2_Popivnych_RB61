@@ -32,4 +32,7 @@
   ### 1 Частина
   <img width="6298" height="3744" alt="function1" src="https://github.com/user-attachments/assets/29106d04-a599-4628-8862-a1bf0a5be62c" />
 
+   ### 2 Частина
+  <img width="7108" height="5204" alt="function2" src="https://github.com/user-attachments/assets/9d9aeeaf-0851-4650-a5d4-b9bcf7083111" />
+
 </details>
