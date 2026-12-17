@@ -27,7 +27,7 @@
 
 
 <details>
-  <summary>function.c</summary>
+  <summary>integral.c</summary>
 
   ### 1 Частина
   <img width="6298" height="3744" alt="function1" src="https://github.com/user-attachments/assets/29106d04-a599-4628-8862-a1bf0a5be62c" />
