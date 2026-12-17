@@ -34,5 +34,9 @@
 
    ### 2 Частина
   <img width="7108" height="5204" alt="function2" src="https://github.com/user-attachments/assets/9d9aeeaf-0851-4650-a5d4-b9bcf7083111" />
+  
+  ### 3 Частина
+  <img width="8192" height="4800" alt="function3" src="https://github.com/user-attachments/assets/485ea1c2-79e6-4ca7-bac6-98b478421d68" />
+
 
 </details>
